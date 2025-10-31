@@ -1,0 +1,38 @@
+.fff{
+    width: 900px;
+    height: 700px;
+    background-color: rgb(1, 84, 58);
+    margin: auto;
+    padding-top: 150px;
+}
+
+.qqq{
+    background-color: rgb(111, 0, 0);
+    width: 300px;
+    height: 80px;
+    margin: auto;
+    margin-bottom: 900px;
+}
+    
+.ooo{
+    color: white;
+    text-align: center;
+
+}
+
+.ppp{
+    background-color: black;
+    width: 600px;
+    height: 350px;
+    margin-right: 300px;
+    margin-top: 100px;
+}
+
+.pop{
+    background-color: rgb(128, 252, 128);
+    width:550px ;
+    height: 300px;
+    margin: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
